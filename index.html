@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find authorized e-waste collection centers near you. Responsible disposal for a greener planet.">
+    <title>E-Waste Locator | Find Recycling Centers Near You</title>
+    
+    <!-- Fonts and Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-recycle logo-icon"></i>
+            </div>
+            <h1 class="title">E-Waste Locator</h1>
+            <p class="subtitle">Join the mission to reduce electronic waste. Find the nearest authorized collection center and dispose of your gadgets responsibly.</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-container">
+                <div class="search-group">
+                    <label for="city-select">Select Your City</label>
+                    <select id="city-select">
+                        <option value="All">All Cities (India)</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Kolkata">Kolkata</option>
+                        <option value="Chennai">Chennai</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Ahmedabad">Ahmedabad</option>
+                        <option value="Jaipur">Jaipur</option>
+                        <option value="Surat">Surat</option>
+                        <option value="Lucknow">Lucknow</option>
+                        <option value="Indore">Indore</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="unique-feature-section">
+            <div class="impact-hub">
+                <div class="hub-header">
+                    <i class="fa-solid fa-seedling hub-icon"></i>
+                    <h2>Eco-Impact Guide</h2>
+                    <p>Select an item to see how recycling it helps the planet.</p>
+                </div>
+                <div class="hub-interaction">
+                    <select id="device-select">
+                        <option value="smartphone">Smartphone</option>
+                        <option value="laptop">Laptop</option>
+                        <option value="tablet">Tablet / iPad</option>
+                        <option value="battery">Lithium Battery</option>
+                        <option value="tv">Television / Monitor</option>
+                    </select>
+                    <div id="impact-display">
+                        <!-- Impact cards will be injected by script.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+            <div id="status-message">Showing all collection centers...</div>
+            <div id="results-grid" class="results-grid">
+                <!-- Center cards will be injected here by script.js -->
+                <div class="loader-placeholder" style="text-align: center; grid-column: 1/-1; padding: 2rem;">
+                    <i class="fa-solid fa-circle-notch fa-spin fa-2x" style="color: var(--primary);"></i>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 E-Waste Locator. Powered by CPCB Authorized Data.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem;">Protecting our environment, one circuit at a time.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

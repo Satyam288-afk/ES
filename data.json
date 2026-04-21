@@ -1,0 +1,83 @@
+[
+    {
+        "id": 1,
+        "name": "Eco-Friendly Recyclers",
+        "city": "Delhi",
+        "address": "Okhla Industrial Estate, Phase III, New Delhi",
+        "contact": "+91 11 2345 6789",
+        "type": "Authorized Recycler",
+        "operating_hours": "09:00 AM - 06:00 PM"
+    },
+    {
+        "id": 2,
+        "name": "Green Earth Dismantlers",
+        "city": "Mumbai",
+        "address": "Dharavi Industrial Area, Mumbai, Maharashtra",
+        "contact": "+91 22 9876 5432",
+        "type": "Authorized Dismantler",
+        "operating_hours": "10:00 AM - 07:00 PM"
+    },
+    {
+        "id": 3,
+        "name": "Tech Trashed Solution",
+        "city": "Bangalore",
+        "address": "Whitefield Main Road, Bangalore, Karnataka",
+        "contact": "+91 80 1234 5678",
+        "type": "Collection Center",
+        "operating_hours": "09:30 AM - 05:30 PM"
+    },
+    {
+        "id": 4,
+        "name": "Clean Bytes India",
+        "city": "Delhi",
+        "address": "Rohini Sector 11, New Delhi",
+        "contact": "+91 11 8765 4321",
+        "type": "Authorized Recycler",
+        "operating_hours": "09:00 AM - 06:00 PM"
+    },
+    {
+        "id": 5,
+        "name": "Oceanic E-Waste Hub",
+        "city": "Mumbai",
+        "address": "Andheri East, Near Metro Station, Mumbai",
+        "contact": "+91 22 5555 4444",
+        "type": "Collection Center",
+        "operating_hours": "10:00 AM - 08:00 PM"
+    },
+    {
+        "id": 6,
+        "name": "Silicon Valley Disposal",
+        "city": "Bangalore",
+        "address": "Electronic City, Phase II, Bangalore",
+        "contact": "+91 80 9999 8888",
+        "type": "Authorized Recycler",
+        "operating_hours": "09:00 AM - 05:00 PM"
+    },
+    {
+        "id": 7,
+        "name": "Heritage E-Waste",
+        "city": "Kolkata",
+        "address": "Salt Lake Sector V, Kolkata, West Bengal",
+        "contact": "+91 33 2222 3333",
+        "type": "Authorized Dismantler",
+        "operating_hours": "10:00 AM - 06:00 PM"
+    },
+    {
+        "id": 8,
+        "name": "Sunrise Recycling",
+        "city": "Chennai",
+        "address": "Ambattur Industrial Estate, Chennai, Tamil Nadu",
+        "contact": "+91 44 4444 5555",
+        "type": "Authorized Recycler",
+        "operating_hours": "09:00 AM - 06:00 PM"
+    },
+    {
+        "id": 9,
+        "name": "Deccan E-Scrap",
+        "city": "Hyderabad",
+        "address": "HITEC City, Hyderabad, Telangana",
+        "contact": "+91 40 6666 7777",
+        "type": "Collection Center",
+        "operating_hours": "10:00 AM - 07:00 PM"
+    }
+]
